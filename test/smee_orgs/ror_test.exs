@@ -131,7 +131,7 @@ defmodule RORTest do
 
     test "overlays ROR data onto the passed Organization, if a suitable record can be found" do
       assert %Organization{
-               base_domain: "cern.ch",
+               base_domain: "home.cern",
                country: "CH",
                displaynames: %{
                  "de" => "Europäische Organisation für Kernforschung",

@@ -4,7 +4,7 @@ defmodule SmeeOrgs.MixProject do
   def project do
     [
       app: :smee_orgs,
-      version: "0.2.0",
+      version: "0.2.1",
       elixir: "~> 1.19",
       start_permanent: Mix.env() == :prod,
       description: "SAML metadata Organization extension for Smee",
@@ -20,13 +20,13 @@ defmodule SmeeOrgs.MixProject do
       docs: [
         main: "readme",
         logo: "logo.png",
-        extras: ["README.md", "LICENSE"]
+        extras: ["README.md", "LICENSE", "CHANGELOG.md", "CODE_OF_CONDUCT.md"]
       ],
       dialyzer: [
         plt_add_apps: [:mix, :smee, :smee_feds]
       ],
       deps: deps(),
-      compilers: Mix.compilers() ++ [:rambo], # Needed until issue fixed in Rambo
+      compilers: Mix.compilers(),
       elixirc_paths: elixirc_paths(Mix.env)
     ]
   end
@@ -41,22 +41,20 @@ defmodule SmeeOrgs.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:smee, ">= 0.6.0"},
-      {:ror, ">= 0.1.1"},
+      {:smee, ">= 0.8.3"},
+      {:ror, ">= 0.1.2"},
       {:sweet_xml, "~> 0.7"},
       {:jason, "~> 1.4"},
       {:domainatrex, "~> 3.2"},
       {:jsonpatch, "~> 2.3"},
-      {:find_site_icon, "~> 1.0.2"},
+      {:find_site_icon, "~> 1.1"},
 
       {:smee_feds, "~> 0.4.0", only: [:dev, :test], runtime: false},
       {:apex, "~> 1.2", only: [:dev, :test], runtime: false},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
-      {:excoveralls, "~> 0.14 and >= 0.14.4", only: [:dev, :test]},
+      {:excoveralls, "~> 0.18", only: [:dev, :test]},
       {:benchee, "~> 1.3", only: [:dev, :test]},
-      {:ex_doc, "~> 0.40.0"},
-      ## FIX THIS
-      {:earmark, "~> 1.4", only: [:dev, :test], runtime: false},
+      {:ex_doc, "~> 0.40", only: [:dev, :test]},
       {:dialyxir, "~> 1.4", only: [:dev], runtime: false},
       {:doctor, "~> 0.21", only: :dev, runtime: false},
       {:json_comparator, "~> 1.0", only: :test, runtime: false},

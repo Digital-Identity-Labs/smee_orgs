@@ -142,7 +142,7 @@ by adding `smee_orgs` to your list of dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:smee_orgs, "~> 0.1.1"}
+    {:smee_orgs, "~> 0.2"}
   ]
 end
 ```

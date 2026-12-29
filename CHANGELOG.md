@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.1] - 2026-12-29
+Patch release
+
+## Fixes
+* Updated some dependencies to fix an issue with Req and Finch in SmeeLogos
+* No longer (re)compiles rambo package, as it's no longer needed after Smee 0.8.0
+* ROR data for CERN is slightly different, so fixing tests
+
 ## [0.2.0] - 2026-06-23
 New URI functions and an updated dependency for finding logos that may be a breaking change for Mac users
 
@@ -32,5 +40,6 @@ New URI functions and an updated dependency for finding logos that may be a brea
 ## [0.1.0] - 2026-04-11
 Initial release
 
+[0.2.1]: https://github.com/Digital-Identity-Labs/smee_orgs/compare/releases/tag/0.2.0...0.2.1
 [0.2.0]: https://github.com/Digital-Identity-Labs/smee_orgs/compare/releases/tag/0.1.0...0.2.0
 [0.1.0]: https://github.com/Digital-Identity-Labs/smee_orgs/compare/releases/tag/0.1.0
